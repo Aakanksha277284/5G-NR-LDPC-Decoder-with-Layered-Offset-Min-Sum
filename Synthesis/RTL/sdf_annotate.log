@@ -1,0 +1,13 @@
+======================================================================
+
+Annotating SDF timing data:
+  Compiled SDF file:     ldpc_decoder_syn.sdf.X
+  Log file:              sdf_annotate.log
+  Backannotation scope:  tb_ldpc_decoder.dut
+  Configuration file:    
+  MTM control:           MAXIMUM
+  Scale factors:         
+  Scale type:            
+
+Time units: 1ns
+

@@ -1,0 +1,45 @@
+    Hinst Name       Module Name             Inst Count           Total Area
+-------------------------------------------------------------------------
+ldpc_decoder                                      84269           331967.880
+  g_pe[0].u_pe       ldpc_pe                        238              793.080
+  g_pe[10].u_pe      ldpc_pe_1002                   246              810.000
+  g_pe[11].u_pe      ldpc_pe_1001                   247              808.920
+  g_pe[12].u_pe      ldpc_pe_1000                   244              801.360
+  g_pe[13].u_pe      ldpc_pe_999                    240              799.200
+  g_pe[14].u_pe      ldpc_pe_998                    246              804.600
+  g_pe[15].u_pe      ldpc_pe_997                    243              803.160
+  g_pe[16].u_pe      ldpc_pe_996                    245              802.800
+  g_pe[17].u_pe      ldpc_pe_995                    246              806.040
+  g_pe[18].u_pe      ldpc_pe_994                    246              806.040
+  g_pe[19].u_pe      ldpc_pe_993                    250              806.760
+  g_pe[1].u_pe       ldpc_pe_1011                   245              804.600
+  g_pe[20].u_pe      ldpc_pe_992                    247              805.320
+  g_pe[21].u_pe      ldpc_pe_991                    244              801.360
+  g_pe[22].u_pe      ldpc_pe_990                    243              805.320
+  g_pe[23].u_pe      ldpc_pe_989                    243              799.200
+  g_pe[24].u_pe      ldpc_pe_988                    242              798.840
+  g_pe[25].u_pe      ldpc_pe_987                    241              797.760
+  g_pe[26].u_pe      ldpc_pe_986                    244              800.280
+  g_pe[27].u_pe      ldpc_pe_985                    247              805.320
+  g_pe[28].u_pe      ldpc_pe_984                    243              799.920
+  g_pe[29].u_pe      ldpc_pe_983                    243              799.560
+  g_pe[2].u_pe       ldpc_pe_1010                   240              795.960
+  g_pe[30].u_pe      ldpc_pe_982                    250              813.600
+  g_pe[31].u_pe      ldpc_pe_981                    246              803.880
+  g_pe[3].u_pe       ldpc_pe_1009                   246              804.600
+  g_pe[4].u_pe       ldpc_pe_1008                   246              806.040
+  g_pe[5].u_pe       ldpc_pe_1007                   245              810.000
+  g_pe[6].u_pe       ldpc_pe_1006                   247              804.600
+  g_pe[7].u_pe       ldpc_pe_1005                   250              809.280
+  g_pe[8].u_pe       ldpc_pe_1004                   245              802.080
+  g_pe[9].u_pe       ldpc_pe_1003                   246              803.160
+  u_csm              regfile_W544_D12_AW6         18660            81302.760
+  u_ctrl             ldpc_ctrl_NLAYERS_MAX12        593             2553.840
+  u_esm              regfile_W32_D8h4d_AW8         7144            29912.760
+  u_ibuf             regfile_W192_D20_AW6         10557            46540.080
+  u_io               ldpc_io_NLAYERS_MAX12         1797             7367.760
+  u_pmem             regfile_W256_D22_AW6         21253            80628.120
+  u_qbuf             regfile_W288_D10_AW4         11176            40361.760
+  u_rom              bg2_rom                        405              867.600
+  u_shf_fwd          cyclic_shifter_W8             1781             4739.040
+  u_shf_inv          cyclic_shifter_W8_980         1625             4462.920

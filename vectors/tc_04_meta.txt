@@ -1,0 +1,9 @@
+test case 04: high_snr_z16
+purpose: Random codewords, Eb/N0 = 3 dB
+seed 2026, llr_step 0.5
+frame  Z  nlayers  max_iter  rate   channel           n_llr  raw_hard_errors
+    0 16       12        16  0.500  AWGN +3.0 dB        320      31
+    1 16       12        16  0.500  AWGN +3.0 dB        320      26
+    2 16       12        16  0.500  AWGN +3.0 dB        320      19
+    3 16       12        16  0.500  AWGN +3.0 dB        320      27
+    4 16       12        16  0.500  AWGN +3.0 dB        320      32

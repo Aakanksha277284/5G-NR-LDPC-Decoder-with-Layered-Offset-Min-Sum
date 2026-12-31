@@ -1,0 +1,14 @@
+test case 06: threshold_z16
+purpose: Near threshold, Eb/N0 = 1.0 dB: varied iteration counts
+seed 2026, llr_step 0.5
+frame  Z  nlayers  max_iter  rate   channel           n_llr  raw_hard_errors
+    0 16       12        16  0.500  AWGN +1.0 dB        320      49
+    1 16       12        16  0.500  AWGN +1.0 dB        320      51
+    2 16       12        16  0.500  AWGN +1.0 dB        320      45
+    3 16       12        16  0.500  AWGN +1.0 dB        320      39
+    4 16       12        16  0.500  AWGN +1.0 dB        320      42
+    5 16       12        16  0.500  AWGN +1.0 dB        320      46
+    6 16       12        16  0.500  AWGN +1.0 dB        320      45
+    7 16       12        16  0.500  AWGN +1.0 dB        320      44
+    8 16       12        16  0.500  AWGN +1.0 dB        320      37
+    9 16       12        16  0.500  AWGN +1.0 dB        320      43

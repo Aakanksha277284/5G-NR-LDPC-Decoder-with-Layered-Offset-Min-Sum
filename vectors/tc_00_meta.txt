@@ -1,0 +1,5 @@
+test case 00: zero_noiseless_z16
+purpose: All-zero codeword, perfect channel
+seed 2026, llr_step 0.5
+frame  Z  nlayers  max_iter  rate   channel           n_llr  raw_hard_errors
+    0 16       12        16  0.500  noiseless           320       0

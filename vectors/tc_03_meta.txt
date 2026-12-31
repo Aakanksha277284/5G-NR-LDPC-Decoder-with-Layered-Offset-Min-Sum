@@ -1,0 +1,7 @@
+test case 03: rand_noiseless_z32
+purpose: Random codewords, perfect channel
+seed 2026, llr_step 0.5
+frame  Z  nlayers  max_iter  rate   channel           n_llr  raw_hard_errors
+    0 32       12        16  0.500  noiseless           640       0
+    1 32       12        16  0.500  noiseless           640       0
+    2 32       12        16  0.500  noiseless           640       0

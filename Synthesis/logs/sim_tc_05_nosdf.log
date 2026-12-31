@@ -1,0 +1,211 @@
+xrun(64): 24.09-s013: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s013: Started on Nov 23, 2026 at 21:05:05 IST
+xrun
+	-64bit
+	-v200x
+	-timescale 1ns/1ps
+	-access +r
+	-mess
+	../Verilog/tb_ldpc_decoder.v
+	../Synthesis/ldpc_decoder_syn.v
+	-v /vlsi/pdk/course_pdk/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/verilog/tcbn65gplus_200a/tcbn65gplus.v
+	-top tb_ldpc_decoder
+	-notimingchecks
+	+VEC=../vectors/tc_05
+	+VCD
+	-l sim_tc_05_nosdf.log
+
+   User defined plus("+") options:
+	+VEC=../vectors/tc_05
+	+VCD
+
+Recompiling... reason: file '../Synthesis/ldpc_decoder_syn.v' is newer than expected.
+	expected: Mon Nov 23 18:35:08 2026
+	actual:   Mon Nov 23 21:02:17 2026
+file: ../Synthesis/ldpc_decoder_syn.v
+	module worklib.ldpc_pe:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_1011:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_1010:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_1009:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_1008:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_1007:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_1006:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_1005:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_1004:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_1003:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_1002:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_1001:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_1000:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_999:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_998:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_997:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_996:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_995:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_994:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_993:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_992:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_991:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_990:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_989:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_988:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_987:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_986:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_985:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_984:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_983:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_982:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_pe_981:v
+		errors: 0, warnings: 0
+	module worklib.regfile_W544_D12_AW6:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_ctrl_NLAYERS_MAX12:v
+		errors: 0, warnings: 0
+	module worklib.regfile_W32_D8h4d_AW8:v
+		errors: 0, warnings: 0
+	module worklib.regfile_W192_D20_AW6:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_io_NLAYERS_MAX12:v
+		errors: 0, warnings: 0
+	module worklib.regfile_W256_D22_AW6:v
+		errors: 0, warnings: 0
+	module worklib.regfile_W288_D10_AW4:v
+		errors: 0, warnings: 0
+	module worklib.bg2_rom:v
+		errors: 0, warnings: 0
+	module worklib.cyclic_shifter_W8:v
+		errors: 0, warnings: 0
+	module worklib.cyclic_shifter_W8_980:v
+		errors: 0, warnings: 0
+	module worklib.ldpc_decoder:v
+		errors: 0, warnings: 0
+file: /vlsi/pdk/course_pdk/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/verilog/tcbn65gplus_200a/tcbn65gplus.v
+	module tcbn65gplus.AO21D2:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.CKND2D2:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.DFD4:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.EDFKCNQD4:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.INR3D4:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.MOAI22D2:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.MUX4ND0:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.ND2D3:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.ND2D4:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.NR2XD1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.OA21D2:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.OA31D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.OA32D0:v
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+		Caching library 'tcbn65gplus' ....... Done
+	Top level design units:
+		tb_ldpc_decoder
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.ldpc_decoder:v <0x13d83823>
+			streams:   0, words:     0
+		tcbn65gplus.AO31D1:v <0x778d334c>
+			streams:   0, words:     0
+		tcbn65gplus.OA31D1:v <0x7f12255f>
+			streams:   0, words:     0
+		tcbn65gplus.OA32D0:v <0x442b6118>
+			streams:   0, words:     0
+		tcbn65gplus.AO21D2:v <0x6f08c67e>
+			streams:   0, words:     0
+		tcbn65gplus.MUX4ND0:v <0x460925f9>
+			streams:   0, words:     0
+		tcbn65gplus.OAI33D1:v <0x59133f0a>
+			streams:   0, words:     0
+		tcbn65gplus.AOI33D1:v <0x73a7fda6>
+			streams:   0, words:     0
+		tcbn65gplus.OA21D2:v <0x184e8836>
+			streams:   0, words:     0
+		tcbn65gplus.DFD4:v <0x105e2874>
+			streams:   0, words:     0
+		tcbn65gplus.EDFKCNQD4:v <0x15908da7>
+			streams:   0, words:     0
+		tcbn65gplus.MOAI22D2:v <0x5cf1d9f5>
+			streams:   0, words:     0
+		tcbn65gplus.XOR3D1:v <0x1e332b52>
+			streams:   0, words:     0
+		tcbn65gplus.HA1D2:v <0x5eb57c54>
+			streams:   0, words:     0
+		tcbn65gplus.FA1D2:v <0x64a6eb18>
+			streams:   0, words:     0
+		tcbn65gplus.FA1D1:v <0x4bea58f9>
+			streams:   0, words:     0
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                     Instances  Unique
+		Modules:                83,375     175
+		UDPs:                   90,157       3
+		Primitives:            285,997       9
+		Timing outputs:         84,228     114
+		Registers:              24,486      51
+		Scalar wires:          108,685       -
+		Expanded wires:             17       3
+		Always blocks:               4       4
+		Initial blocks:             13      13
+		Pseudo assignments:          1       -
+		Timing checks:             152       -
+		Simulation timescale:      1ps
+	Writing initial simulation snapshot: worklib.tb_ldpc_decoder:v
+Loading snapshot worklib.tb_ldpc_decoder:v .................... Done
+xcelium> source /vlsi/cad/cadence/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> run
+xmsim: *W,PRUASZ: Unpacked array at "tb_ldpc_decoder.llr" of 65536 elements exceeds limit of 16384 - not probed
+ Use 'probe -create -unpacked 65536 tb_ldpc_decoder.llr' or 'setenv SHM_UNPACKED_LIMIT 65536' to adjust limit.
+TB: ../vectors/tc_05  frames 5  LLRs 3200  output bits 1600  stall 0
+  frame  0 done:  4 iterations, converged 1, decode+load 1537 cycles
+  frame  1 done:  5 iterations, converged 1, decode+load 1985 cycles
+  frame  2 done:  4 iterations, converged 1, decode+load 1985 cycles
+  frame  3 done:  4 iterations, converged 1, decode+load 1770 cycles
+  frame  4 done:  4 iterations, converged 1, decode+load 1770 cycles
+PASS ../vectors/tc_05: 5 frames, 1600 bits bit-exact, 5667 cycles total
+Simulation complete via $finish(1) at time 28332500 PS + 0
+../Verilog/tb_ldpc_decoder.v:165             $finish;
+xcelium> exit
+TOOL:	xrun(64)	24.09-s013: Exiting on Nov 23, 2026 at 21:05:22 IST  (total: 00:00:17)

@@ -1,0 +1,7 @@
+# Cadence Genus(TM) Synthesis Solution, Version 23.17-s085_1, built Feb  6 2026 13:53:16
+
+# Date: Mon Nov 23 20:36:52 2026
+# Host: vlsi127.ee.iitb.ac.in (x86_64 w/Linux 4.18.0-553.123.1.el8_10.x86_64) (64cores*128cpus*1physical cpu*AMD EPYC 7763 64-Core Processor 512KB)
+# OS:   Red Hat Enterprise Linux 8.10 (Ootpa)
+
+source synthesis.tcl

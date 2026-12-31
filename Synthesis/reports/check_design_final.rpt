@@ -1,0 +1,161 @@
+
+ 	 Check Design Report (c)
+	 ------------------- 
+No subdesign's name is greater than 1.5k in length.
+
+ Feedthrough Module(s)
+ -------------------------
+No feed through module in 'ldpc_decoder'
+
+  Unresolved References & Empty Modules
+  ------------------------------------- 
+No unresolved references in design 'ldpc_decoder'
+
+No empty modules in design 'ldpc_decoder'
+
+ Unloaded Pin(s), Port(s)
+ -------------------------
+No unloaded sequential element in 'ldpc_decoder'
+
+No unloaded port in 'ldpc_decoder'
+
+ Unloaded Combinational Pin(s)
+ -------------------------------
+No unloaded combinational element in 'ldpc_decoder'
+
+ Assigns
+ ------- 
+Total number of assign statements in design 'ldpc_decoder' : 0
+
+ Undriven Port(s)/Pin(s)
+ ------------------------
+No undriven combinational pin in 'ldpc_decoder'
+
+No undriven sequential pin in 'ldpc_decoder'
+
+The following hierarchical pin(s) in design 'ldpc_decoder' are undriven
+hpin:ldpc_decoder/u_csm/waddr[5] 	 (fanout : 0)
+hpin:ldpc_decoder/u_csm/waddr[4] 	 (fanout : 0)
+hpin:ldpc_decoder/u_csm/waddr[3] 	 (fanout : 0)
+hpin:ldpc_decoder/u_csm/waddr[2] 	 (fanout : 0)
+hpin:ldpc_decoder/u_csm/waddr[1] 	 (fanout : 0)
+hpin:ldpc_decoder/u_csm/waddr[0] 	 (fanout : 0)
+Total number of hierarchical undriven pins in design 'ldpc_decoder' : 6
+
+No undriven port in 'ldpc_decoder'
+
+ Multidriven Port(s)/Pin(s)
+--------------------------
+
+No multidriven combinational pin in 'ldpc_decoder'
+
+No multidriven sequential pin in 'ldpc_decoder'
+
+No multidriven hierarchical pin in 'ldpc_decoder'
+
+No multidriven ports in 'ldpc_decoder'
+
+No multidriven unloaded nets in 'ldpc_decoder'
+
+  Constant Pin(s)
+  ----------------
+No constant combinational pin(s) in design 'ldpc_decoder'
+
+No constant sequential pin(s) in design 'ldpc_decoder'
+
+No constant hierarchical pin(s) in design 'ldpc_decoder'
+
+No constant connected ports in design 'ldpc_decoder'
+
+  Preserved instances(s)
+  ----------------
+No preserved combinational instance(s) in design 'ldpc_decoder'
+No preserved sequential instance(s) in design 'ldpc_decoder'
+No preserved hierarchical instance(s) in design 'ldpc_decoder'
+
+  Physical only instances(s)
+  ----------------
+No physical only instance(s) in design 'ldpc_decoder'
+
+  Logical only instance(s) and linked libcells
+    -----------------------------------------
+No logical only instance(s) in design 'ldpc_decoder'
+
+Libcells with no corresponding LEF
+----------------------------------
+No libcell(s) found.
+
+LEF cells with no corresponding libcell
+---------------------------------------
+lib_cell:default_emulate_libset_max/physical_cells/FILL1
+lib_cell:default_emulate_libset_max/physical_cells/FILL16
+lib_cell:default_emulate_libset_max/physical_cells/FILL1_LL
+lib_cell:default_emulate_libset_max/physical_cells/FILL2
+lib_cell:default_emulate_libset_max/physical_cells/FILL32
+lib_cell:default_emulate_libset_max/physical_cells/FILL4
+lib_cell:default_emulate_libset_max/physical_cells/FILL64
+lib_cell:default_emulate_libset_max/physical_cells/FILL8
+lib_cell:default_emulate_libset_max/physical_cells/FILL_NW_FA_LL
+lib_cell:default_emulate_libset_max/physical_cells/FILL_NW_HH
+lib_cell:default_emulate_libset_max/physical_cells/FILL_NW_LL
+lib_cell:default_emulate_libset_max/physical_cells/ISOHID1
+lib_cell:default_emulate_libset_max/physical_cells/ISOHID2
+lib_cell:default_emulate_libset_max/physical_cells/ISOHID4
+lib_cell:default_emulate_libset_max/physical_cells/ISOHID8
+lib_cell:default_emulate_libset_max/physical_cells/ISOLOD1
+lib_cell:default_emulate_libset_max/physical_cells/ISOLOD2
+lib_cell:default_emulate_libset_max/physical_cells/ISOLOD4
+lib_cell:default_emulate_libset_max/physical_cells/ISOLOD8
+lib_cell:default_emulate_libset_max/physical_cells/LVLHLD1
+lib_cell:default_emulate_libset_max/physical_cells/LVLHLD2
+lib_cell:default_emulate_libset_max/physical_cells/LVLHLD4
+lib_cell:default_emulate_libset_max/physical_cells/LVLHLD8
+lib_cell:default_emulate_libset_max/physical_cells/LVLLHCD1
+lib_cell:default_emulate_libset_max/physical_cells/LVLLHCD2
+lib_cell:default_emulate_libset_max/physical_cells/LVLLHCD4
+lib_cell:default_emulate_libset_max/physical_cells/LVLLHCD8
+lib_cell:default_emulate_libset_max/physical_cells/LVLLHD1
+lib_cell:default_emulate_libset_max/physical_cells/LVLLHD2
+lib_cell:default_emulate_libset_max/physical_cells/LVLLHD4
+lib_cell:default_emulate_libset_max/physical_cells/LVLLHD8
+lib_cell:default_emulate_libset_max/physical_cells/LVLLHFACD1
+lib_cell:default_emulate_libset_max/physical_cells/LVLLHFACD2
+lib_cell:default_emulate_libset_max/physical_cells/LVLLHFACD4
+lib_cell:default_emulate_libset_max/physical_cells/LVLLHFACD8
+lib_cell:default_emulate_libset_max/physical_cells/LVLLHFAD1
+lib_cell:default_emulate_libset_max/physical_cells/LVLLHFAD2
+lib_cell:default_emulate_libset_max/physical_cells/LVLLHFAD4
+lib_cell:default_emulate_libset_max/physical_cells/LVLLHFAD8
+Total number cell(s) with only physical (LEF) Info : 39
+
+ Summary
+ ------- 
+
+              Name                       Total
+----------------------------------------------
+Unresolved References                        0
+Empty Modules                                0
+Unloaded Port(s)                             0
+Unloaded Sequential Pin(s)                   0
+Unloaded Combinational Pin(s)                0
+Assigns                                      0
+Undriven Port(s)                             0
+Undriven Leaf Pin(s)                         0
+Undriven hierarchical pin(s)                 6
+Multidriven Port(s)                          0
+Multidriven Leaf Pin(s)                      0
+Multidriven hierarchical Pin(s)              0
+Multidriven unloaded net(s)                  0
+Constant Port(s)                             0
+Constant Leaf Pin(s)                         0
+Constant hierarchical Pin(s)                 0
+Preserved leaf instance(s)                   0
+Preserved hierarchical instance(s)           0
+Feedthrough Modules(s)                       0
+Libcells with no LEF cell                    0
+Physical (LEF) cells with no libcell        39
+Subdesigns with long module name             0
+Physical only instance(s)                    0
+Logical only instance(s)                     0
+
+  Done Checking the design.

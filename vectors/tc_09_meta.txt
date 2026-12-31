@@ -1,0 +1,7 @@
+test case 09: low_snr_z32
+purpose: Very low SNR, Eb/N0 = -2 dB: expect no convergence
+seed 2026, llr_step 0.5
+frame  Z  nlayers  max_iter  rate   channel           n_llr  raw_hard_errors
+    0 32       12        16  0.500  AWGN -2.0 dB        640     137
+    1 32       12        16  0.500  AWGN -2.0 dB        640     138
+    2 32       12        16  0.500  AWGN -2.0 dB        640     132

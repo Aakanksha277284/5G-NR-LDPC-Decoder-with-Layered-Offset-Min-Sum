@@ -1,0 +1,524 @@
+[11/24 03:11:55      0s] 
+[11/24 03:11:55      0s] Cadence Innovus(TM) Implementation System.
+[11/24 03:11:55      0s] Copyright 2024 Cadence Design Systems, Inc. All rights reserved worldwide.
+[11/24 03:11:55      0s] 
+[11/24 03:11:55      0s] Version:	v23.17-s090_1, built Mon Feb 9 15:45:13 PST 2026
+[11/24 03:11:55      0s] Options:	
+[11/24 03:11:55      0s] Date:		Tue Nov 24 03:11:55 2026
+[11/24 03:11:55      0s] Host:		vlsi127.ee.iitb.ac.in (x86_64 w/Linux 4.18.0-553.123.1.el8_10.x86_64) (64cores*128cpus*AMD EPYC 7763 64-Core Processor 512KB)
+[11/24 03:11:55      0s] OS:		Red Hat Enterprise Linux 8.10 (Ootpa)
+[11/24 03:11:55      0s] 
+[11/24 03:11:55      0s] License:
+[11/24 03:11:55      0s] 		[03:11:55.274297] Configured Lic search path (23.02-s006): 5280@14.139.1.126
+
+[11/24 03:11:56      0s] 		invs	Innovus Implementation System	23.1	checkout succeeded
+[11/24 03:11:56      0s] 		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+[11/24 03:12:15     14s] Memory management switch to non-aggressive memory release mode.
+[11/24 03:12:15     14s] 
+[11/24 03:12:15     14s] OS Mmap count monitoring thread starts. Limit of OS Mmap count is 65530
+[11/24 03:12:15     14s] 
+[11/24 03:12:20     16s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Innovus v23.17-s090_1 (64bit) 02/09/2026 15:45 (Linux 3.10.0-693.el7.x86_64)
+[11/24 03:12:24     19s] @(#)CDS: NanoRoute 23.17-s090_1 NR260126-2134/23_17-UB (database version 18.20.682) {superthreading v2.20}
+[11/24 03:12:24     19s] @(#)CDS: AAE 23.17-s025 (64bit) 02/09/2026 (Linux 3.10.0-693.el7.x86_64)
+[11/24 03:12:24     19s] @(#)CDS: CTE 23.17-s038_1 () Feb  4 2026 22:23:13 ( )
+[11/24 03:12:24     19s] @(#)CDS: SYNTECH 23.17-s006_1 () Jan 20 2026 01:15:57 ( )
+[11/24 03:12:24     19s] @(#)CDS: CPE v23.17-s060
+[11/24 03:12:24     19s] @(#)CDS: IQuantus/TQuantus 23.1.1-s583 (64bit) Mon Nov 24 21:09:39 PST 2025 (Linux 3.10.0-693.el7.x86_64)
+[11/24 03:12:24     19s] @(#)CDS: OA 22.61-p027 Wed May 14 22:25:16 2025
+[11/24 03:12:24     19s] @(#)CDS: SGN 23.10-d005 (03-Oct-2023) (64 bit executable, TkQt5.15.9)
+[11/24 03:12:24     19s] @(#)CDS: RCDB 11.15.0
+[11/24 03:12:24     19s] @(#)CDS: STYLUS 23.16-s001_1 (07/11/2025 08:51 PDT)
+[11/24 03:12:24     19s] @(#)CDS: IntegrityPlanner-23.17-17130 (23.17) (2025-12-03 09:08:16+0800)
+[11/24 03:12:24     19s] @(#)CDS: SYNTHESIS_ENGINE 23.17-s085
+[11/24 03:12:24     19s] Create and set the environment variable TMPDIR to /home/ee671_22/Synthesis_Examples/ldpc_decoder/physical_design/innovus_temp_2386116_276b2aa0-5ba3-4d62-bcfc-e8429492ad4b_vlsi127.ee.iitb.ac.in_ee671_22_glZ8NK.
+
+[11/24 03:12:24     19s] Change the soft stacksize limit to 0.2%RAM (1030 mbytes). Set global soft_stack_size_limit to change the value.
+[11/24 03:12:26     20s] Info: Process UID = 2386116 / 276b2aa0-5ba3-4d62-bcfc-e8429492ad4b / Nd7Pdv6WIS
+[11/24 03:12:26     20s] 
+[11/24 03:12:26     20s] **INFO:  MMMC transition support version v31-84 
+[11/24 03:12:26     20s] 
+[11/24 03:12:26     20s] <CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+[11/24 03:12:26     20s] <CMD> suppressMessage ENCEXT-2799
+[11/24 03:12:26     20s] <CMD> getVersion
+[11/24 03:12:27     20s] [INFO] Loading PVS 24.12 fill procedures
+[11/24 03:12:27     21s] <CMD> win
+[11/24 03:12:58     21s] <CMD> restoreDesign out_pnr/05_final.enc.dat ldpc_decoder
+[11/24 03:12:59     21s] #% Begin load design ... (date=11/24 03:12:59, mem=1910.1M)
+[11/24 03:12:59     22s] Set Default Input Pin Transition as 0.1 ps.
+[11/24 03:12:59     22s] **WARN: (IMPDC-1697):	delaycal_input_transition_delay command need to be used after design loading. Values will be overwritten.
+[11/24 03:13:00     22s] Loading design 'ldpc_decoder' saved by 'Innovus' '23.17-s090_1' on 'Tue Nov 24 02:47:39 2026'.
+[11/24 03:13:00     22s] % Begin Load MMMC data ... (date=11/24 03:13:00, mem=1914.3M)
+[11/24 03:13:00     22s] % End Load MMMC data ... (date=11/24 03:13:00, total cpu=0:00:00.0, real=0:00:00.0, peak res=1915.9M, current mem=1915.9M)
+[11/24 03:13:00     22s] 
+[11/24 03:13:00     22s] Loading LEF file /home/ee671_22/Synthesis_Examples/ldpc_decoder/physical_design/out_pnr/05_final.enc.dat/libs/lef/tcbn65gplus_9lmT2.lef ...
+[11/24 03:13:00     22s] Set DBUPerIGU to M2 pitch 400.
+[11/24 03:13:00     23s] **WARN: (IMPLF-200):	Pin 'I' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[11/24 03:13:00     23s] Type 'man IMPLF-200' for more detail.
+[11/24 03:13:00     23s] 
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+[11/24 03:13:00     23s] Loading view definition file from /home/ee671_22/Synthesis_Examples/ldpc_decoder/physical_design/out_pnr/05_final.enc.dat/viewDefinition.tcl
+[11/24 03:13:00     23s] Reading libs_wc timing library '/vlsi/pdk/course_pdk/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn65gplus_200a/tcbn65gpluswc_ccs.lib' ...
+[11/24 03:13:13     35s] **WARN: (TECHLIB-302):	No function defined for cell 'OD18DCAP64'. The cell will only be used for analysis. (File /vlsi/pdk/course_pdk/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn65gplus_200a/tcbn65gpluswc_ccs.lib)
+[11/24 03:13:13     35s] **WARN: (TECHLIB-302):	No function defined for cell 'OD18DCAP32'. The cell will only be used for analysis. (File /vlsi/pdk/course_pdk/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn65gplus_200a/tcbn65gpluswc_ccs.lib)
+[11/24 03:13:13     35s] **WARN: (TECHLIB-302):	No function defined for cell 'OD18DCAP16'. The cell will only be used for analysis. (File /vlsi/pdk/course_pdk/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn65gplus_200a/tcbn65gpluswc_ccs.lib)
+[11/24 03:13:13     35s] **WARN: (TECHLIB-302):	No function defined for cell 'DCAP8'. The cell will only be used for analysis. (File /vlsi/pdk/course_pdk/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn65gplus_200a/tcbn65gpluswc_ccs.lib)
+[11/24 03:13:13     35s] **WARN: (TECHLIB-302):	No function defined for cell 'DCAP64'. The cell will only be used for analysis. (File /vlsi/pdk/course_pdk/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn65gplus_200a/tcbn65gpluswc_ccs.lib)
+[11/24 03:13:13     35s] **WARN: (TECHLIB-302):	No function defined for cell 'DCAP4'. The cell will only be used for analysis. (File /vlsi/pdk/course_pdk/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn65gplus_200a/tcbn65gpluswc_ccs.lib)
+[11/24 03:13:13     35s] **WARN: (TECHLIB-302):	No function defined for cell 'DCAP32'. The cell will only be used for analysis. (File /vlsi/pdk/course_pdk/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn65gplus_200a/tcbn65gpluswc_ccs.lib)
+[11/24 03:13:13     35s] **WARN: (TECHLIB-302):	No function defined for cell 'DCAP16'. The cell will only be used for analysis. (File /vlsi/pdk/course_pdk/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn65gplus_200a/tcbn65gpluswc_ccs.lib)
+[11/24 03:13:13     35s] **WARN: (TECHLIB-302):	No function defined for cell 'DCAP'. The cell will only be used for analysis. (File /vlsi/pdk/course_pdk/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn65gplus_200a/tcbn65gpluswc_ccs.lib)
+[11/24 03:13:13     35s] **WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /vlsi/pdk/course_pdk/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn65gplus_200a/tcbn65gpluswc_ccs.lib)
+[11/24 03:13:13     36s] **WARN: (TECHLIB-1435):	The dc_current values are not monotonically decreasing in the range '0.003015' to '0.00315' for 'output_voltage' '0.045000' for dc_current table defined in pin 'Z' and cell 'DEL005'. The absolute threshold used is  0.000008 calculated from max_current 0.076780. (File /vlsi/pdk/course_pdk/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn65gplus_200a/tcbn65gpluswc_ccs.lib, Line 4458372)
+[11/24 03:13:14     36s] Read 816 cells in library 'tcbn65gpluswc_ccs' 
+[11/24 03:13:14     36s] Reading libs_bc timing library '/vlsi/pdk/course_pdk/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn65gplus_200a/tcbn65gplusbc_ccs.lib' ...
+[11/24 03:13:26     49s] **WARN: (TECHLIB-302):	No function defined for cell 'OD18DCAP64'. The cell will only be used for analysis. (File /vlsi/pdk/course_pdk/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn65gplus_200a/tcbn65gplusbc_ccs.lib)
+[11/24 03:13:26     49s] **WARN: (TECHLIB-302):	No function defined for cell 'OD18DCAP32'. The cell will only be used for analysis. (File /vlsi/pdk/course_pdk/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn65gplus_200a/tcbn65gplusbc_ccs.lib)
+[11/24 03:13:26     49s] **WARN: (TECHLIB-302):	No function defined for cell 'OD18DCAP16'. The cell will only be used for analysis. (File /vlsi/pdk/course_pdk/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn65gplus_200a/tcbn65gplusbc_ccs.lib)
+[11/24 03:13:26     49s] **WARN: (TECHLIB-302):	No function defined for cell 'DCAP8'. The cell will only be used for analysis. (File /vlsi/pdk/course_pdk/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn65gplus_200a/tcbn65gplusbc_ccs.lib)
+[11/24 03:13:26     49s] **WARN: (TECHLIB-302):	No function defined for cell 'DCAP64'. The cell will only be used for analysis. (File /vlsi/pdk/course_pdk/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn65gplus_200a/tcbn65gplusbc_ccs.lib)
+[11/24 03:13:26     49s] **WARN: (TECHLIB-302):	No function defined for cell 'DCAP4'. The cell will only be used for analysis. (File /vlsi/pdk/course_pdk/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn65gplus_200a/tcbn65gplusbc_ccs.lib)
+[11/24 03:13:26     49s] **WARN: (TECHLIB-302):	No function defined for cell 'DCAP32'. The cell will only be used for analysis. (File /vlsi/pdk/course_pdk/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn65gplus_200a/tcbn65gplusbc_ccs.lib)
+[11/24 03:13:26     49s] **WARN: (TECHLIB-302):	No function defined for cell 'DCAP16'. The cell will only be used for analysis. (File /vlsi/pdk/course_pdk/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn65gplus_200a/tcbn65gplusbc_ccs.lib)
+[11/24 03:13:26     49s] **WARN: (TECHLIB-302):	No function defined for cell 'DCAP'. The cell will only be used for analysis. (File /vlsi/pdk/course_pdk/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn65gplus_200a/tcbn65gplusbc_ccs.lib)
+[11/24 03:13:26     49s] **WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /vlsi/pdk/course_pdk/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn65gplus_200a/tcbn65gplusbc_ccs.lib)
+[11/24 03:13:27     49s] **WARN: (TECHLIB-1435):	The dc_current values are not monotonically decreasing in the range '0.02048' to '0.02278' for 'output_voltage' '0.055000' for dc_current table defined in pin 'Z' and cell 'DEL005'. The absolute threshold used is  0.000022 calculated from max_current 0.223600. (File /vlsi/pdk/course_pdk/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn65gplus_200a/tcbn65gplusbc_ccs.lib, Line 4458372)
+[11/24 03:13:27     49s] **WARN: (TECHLIB-1435):	The dc_current values are not monotonically decreasing in the range '0.003639' to '0.003934' for 'output_voltage' '0.165000' for dc_current table defined in pin 'Z' and cell 'DEL005'. The absolute threshold used is  0.000022 calculated from max_current 0.223600. (File /vlsi/pdk/course_pdk/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn65gplus_200a/tcbn65gplusbc_ccs.lib, Line 4458372)
+[11/24 03:13:27     50s] Read 816 cells in library 'tcbn65gplusbc_ccs' 
+[11/24 03:13:31     50s] Ending "PreSetAnalysisView" (total cpu=0:00:27.6, real=0:00:31.0, peak res=2403.6M, current mem=1961.5M)
+[11/24 03:13:31     50s] *** End library_loading (cpu=0.46min, real=0.52min, mem=473.0M, fe_cpu=0.85min, fe_real=1.60min, fe_mem=2254.1M) ***
+[11/24 03:13:31     50s] % Begin Load netlist data ... (date=11/24 03:13:31, mem=1961.5M)
+[11/24 03:13:31     50s] *** Begin netlist parsing (mem=2254.1M) ***
+[11/24 03:13:31     50s] Created 816 new cells from 2 timing libraries.
+[11/24 03:13:31     50s] Reading netlist ...
+[11/24 03:13:31     50s] Backslashed names will retain backslash and a trailing blank character.
+[11/24 03:13:31     50s] Reading verilogBinary netlist '/home/ee671_22/Synthesis_Examples/ldpc_decoder/physical_design/out_pnr/05_final.enc.dat/ldpc_decoder.v.bin'
+[11/24 03:13:31     50s] 
+[11/24 03:13:31     50s] *** Memory Usage v#1 (Current mem = 2254.059M, initial mem = 850.961M) ***
+[11/24 03:13:31     50s] *** End netlist parsing (cpu=0:00:00.1, real=0:00:00.0, mem=2254.1M) ***
+[11/24 03:13:31     50s] % End Load netlist data ... (date=11/24 03:13:31, total cpu=0:00:00.2, real=0:00:00.0, peak res=2034.0M, current mem=2034.0M)
+[11/24 03:13:31     50s] Set top cell to ldpc_decoder.
+[11/24 03:13:32     51s] Hooked 1632 DB cells to tlib cells.
+[11/24 03:13:32     51s] Ending "BindLib:" (total cpu=0:00:00.2, real=0:00:01.0, peak res=2084.2M, current mem=2084.2M)
+[11/24 03:13:32     51s] Starting recursive module instantiation check.
+[11/24 03:13:32     51s] No recursion found.
+[11/24 03:13:32     51s] Building hierarchical netlist for Cell ldpc_decoder ...
+[11/24 03:13:32     51s] ***** UseNewTieNetMode *****.
+[11/24 03:13:32     51s] *** Netlist is unique.
+[11/24 03:13:32     51s] Setting Std. cell height to 3600 DBU (smallest netlist inst).
+[11/24 03:13:32     51s] ** info: there are 1714 modules.
+[11/24 03:13:32     51s] ** info: there are 84269 stdCell insts.
+[11/24 03:13:32     51s] ** info: there are 84269 stdCell insts with at least one signal pin.
+[11/24 03:13:32     51s] 
+[11/24 03:13:32     51s] *** Memory Usage v#1 (Current mem = 2278.059M, initial mem = 850.961M) ***
+[11/24 03:13:32     51s] *info: set bottom ioPad orient R0
+[11/24 03:13:32     51s] **WARN: (IMPFP-3961):	The techSite 'dcore' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[11/24 03:13:32     51s] Type 'man IMPFP-3961' for more detail.
+[11/24 03:13:32     51s] **WARN: (IMPFP-3961):	The techSite 'ccore' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[11/24 03:13:32     51s] Type 'man IMPFP-3961' for more detail.
+[11/24 03:13:32     51s] Start create_tracks
+[11/24 03:13:32     51s] Loading preference file /home/ee671_22/Synthesis_Examples/ldpc_decoder/physical_design/out_pnr/05_final.enc.dat/gui.pref.tcl ...
+[11/24 03:13:32     51s] ##  Process: 65            (User Set)               
+[11/24 03:13:32     51s] ##     Node: (not set)                           
+[11/24 03:13:32     51s] 
+##  Check design process and node:  
+##  Design tech node is not set.
+
+[11/24 03:13:32     51s] Applying the recommended capacitance filtering threshold values for 65nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.1.
+[11/24 03:13:32     51s] 	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+[11/24 03:13:32     51s] 	Capacitance filtering mode(-capFilterMode option of the setExtractRCMode) is 'relAndCoup' for all engines.
+[11/24 03:13:32     51s] 	The accuracy mode for postRoute effortLevel low extraction will be set to 'high'.
+[11/24 03:13:32     51s] 	Default value for EffortLevel(-effortLevel option of the setExtractRCMode) in postRoute extraction mode will be 'medium' if Quantus QRC technology file is specified else 'low'.
+[11/24 03:13:32     51s] **WARN: (IMPOPT-3602):	The specified path group name tdgp_reg2reg_default is not defined.
+[11/24 03:13:32     51s] Type 'man IMPOPT-3602' for more detail.
+[11/24 03:13:32     51s] Effort level <high> specified for tdgp_reg2reg_default path_group
+[11/24 03:13:32     51s] Slack adjustment of -0 applied on tdgp_reg2reg_default path_group
+[11/24 03:13:32     51s] Change floorplan default-technical-site to 'core'.
+[11/24 03:13:32     51s] Extraction setup Delayed 
+[11/24 03:13:32     51s] *Info: initialize multi-corner CTS.
+[11/24 03:13:35     52s] Ending "SetAnalysisView" (total cpu=0:00:00.3, real=0:00:03.0, peak res=2601.8M, current mem=2109.3M)
+[11/24 03:13:35     52s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[11/24 03:13:35     52s] 
+[11/24 03:13:35     52s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[11/24 03:13:35     52s] Summary for sequential cells identification: 
+[11/24 03:13:35     52s]   Identified SBFF number: 199
+[11/24 03:13:35     52s]   Identified MBFF number: 0
+[11/24 03:13:35     52s]   Identified SB Latch number: 84
+[11/24 03:13:35     52s]   Identified MB Latch number: 0
+[11/24 03:13:35     52s]   Not identified SBFF number: 0
+[11/24 03:13:35     52s]   Not identified MBFF number: 0
+[11/24 03:13:35     52s]   Not identified SB Latch number: 0
+[11/24 03:13:35     52s]   Not identified MB Latch number: 0
+[11/24 03:13:35     52s]   Number of sequential cells which are not FFs: 20
+[11/24 03:13:35     52s] Total number of combinational cells: 483
+[11/24 03:13:35     52s] Total number of sequential cells: 303
+[11/24 03:13:35     52s] Total number of tristate cells: 11
+[11/24 03:13:35     52s] Total number of level shifter cells: 0
+[11/24 03:13:35     52s] Total number of power gating cells: 0
+[11/24 03:13:35     52s] Total number of isolation cells: 0
+[11/24 03:13:35     52s] Total number of power switch cells: 0
+[11/24 03:13:35     52s] Total number of pulse generator cells: 0
+[11/24 03:13:35     52s] Total number of always on buffers: 0
+[11/24 03:13:35     52s] Total number of retention cells: 0
+[11/24 03:13:35     52s] Total number of physical cells: 19
+[11/24 03:13:35     52s] List of usable buffers: GBUFFD1 CKBD1 CKBD0 BUFFD1 BUFFD0 CKBD2 BUFFD2 CKBD3 BUFFD3 GBUFFD3 GBUFFD2 CKBD4 BUFFD4 GBUFFD4 CKBD6 BUFFD6 CKBD8 BUFFD8 CKBD12 BUFFD12 GBUFFD8 CKBD16 BUFFD16 CKBD20 BUFFD20 CKBD24 BUFFD24
+[11/24 03:13:35     52s] Total number of usable buffers: 27
+[11/24 03:13:35     52s] List of unusable buffers:
+[11/24 03:13:35     52s] Total number of unusable buffers: 0
+[11/24 03:13:35     52s] List of usable inverters: INVD1 INVD0 CKND1 CKND0 INVD2 GINVD2 GINVD1 CKND2 INVD3 CKND3 INVD4 CKND4 GINVD4 GINVD3 INVD6 CKND6 INVD8 CKND8 GINVD8 INVD12 CKND12 INVD16 CKND16 INVD20 CKND20 INVD24 CKND24
+[11/24 03:13:35     52s] Total number of usable inverters: 27
+[11/24 03:13:35     52s] List of unusable inverters:
+[11/24 03:13:35     52s] Total number of unusable inverters: 0
+[11/24 03:13:35     52s] List of identified usable delay cells: DEL005 DEL01 DEL015 DEL02 DEL0 DEL1 DEL2 DEL3 DEL4
+[11/24 03:13:35     52s] Total number of identified usable delay cells: 9
+[11/24 03:13:35     52s] List of identified unusable delay cells:
+[11/24 03:13:35     52s] Total number of identified unusable delay cells: 0
+[11/24 03:13:35     52s] 
+[11/24 03:13:35     52s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+[11/24 03:13:35     52s] 
+[11/24 03:13:35     52s] TimeStamp Deleting Cell Server Begin ...
+[11/24 03:13:35     52s] 
+[11/24 03:13:35     52s] TimeStamp Deleting Cell Server End ...
+[11/24 03:13:35     52s] Ending "Cell type marking" (total cpu=0:00:00.0, real=0:00:00.0, peak res=2610.8M, current mem=2610.8M)
+[11/24 03:13:35     52s] 
+[11/24 03:13:35     52s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[11/24 03:13:35     52s] Summary for sequential cells identification: 
+[11/24 03:13:35     52s]   Identified SBFF number: 199
+[11/24 03:13:35     52s]   Identified MBFF number: 0
+[11/24 03:13:35     52s]   Identified SB Latch number: 84
+[11/24 03:13:35     52s]   Identified MB Latch number: 0
+[11/24 03:13:35     52s]   Not identified SBFF number: 0
+[11/24 03:13:35     52s]   Not identified MBFF number: 0
+[11/24 03:13:35     52s]   Not identified SB Latch number: 0
+[11/24 03:13:35     52s]   Not identified MB Latch number: 0
+[11/24 03:13:35     52s]   Number of sequential cells which are not FFs: 20
+[11/24 03:13:35     52s]  Visiting view : view_setup
+[11/24 03:13:35     52s]    : PowerDomain = none : Weighted F : unweighted  = 15.10 (1.000) with rcCorner = 0
+[11/24 03:13:35     52s]    : PowerDomain = none : Weighted F : unweighted  = 12.20 (1.000) with rcCorner = -1
+[11/24 03:13:35     52s]  Visiting view : view_hold
+[11/24 03:13:35     52s]    : PowerDomain = none : Weighted F : unweighted  = 7.40 (1.000) with rcCorner = 1
+[11/24 03:13:35     52s]    : PowerDomain = none : Weighted F : unweighted  = 6.40 (1.000) with rcCorner = -1
+[11/24 03:13:35     52s] 
+[11/24 03:13:35     52s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[11/24 03:13:35     52s] 
+[11/24 03:13:35     52s] TimeStamp Deleting Cell Server Begin ...
+[11/24 03:13:35     52s] 
+[11/24 03:13:35     52s] TimeStamp Deleting Cell Server End ...
+[11/24 03:13:35     52s] Reading floorplan file - /home/ee671_22/Synthesis_Examples/ldpc_decoder/physical_design/out_pnr/05_final.enc.dat/ldpc_decoder.fp.gz (mem = 2708.8M).
+[11/24 03:13:35     52s] % Begin Load floorplan data ... (date=11/24 03:13:35, mem=2613.4M)
+[11/24 03:13:36     52s] *info: reset 85383 existing net BottomPreferredLayer and AvoidDetour
+[11/24 03:13:36     52s] Deleting old partition specification.
+[11/24 03:13:36     52s] Set FPlanBox to (0 0 1539600 1532400)
+[11/24 03:13:36     52s] **WARN: (IMPFP-3961):	The techSite 'dcore' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[11/24 03:13:36     52s] Type 'man IMPFP-3961' for more detail.
+[11/24 03:13:36     52s] **WARN: (IMPFP-3961):	The techSite 'ccore' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[11/24 03:13:36     52s] Type 'man IMPFP-3961' for more detail.
+[11/24 03:13:36     52s]  ... processed partition successfully.
+[11/24 03:13:36     52s] Reading binary special route file /home/ee671_22/Synthesis_Examples/ldpc_decoder/physical_design/out_pnr/05_final.enc.dat/ldpc_decoder.fp.spr.gz (Created by Innovus v23.17-s090_1 on Tue Nov 24 02:47:37 2026, version: 1)
+[11/24 03:13:36     52s] Convert 0 swires and 0 svias from compressed groups
+[11/24 03:13:36     52s] 36 swires and 38 svias were compressed
+[11/24 03:13:36     52s] 36 swires and 38 svias were decompressed from small or sparse groups
+[11/24 03:13:36     52s] Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=2613.4M, current mem=2613.4M)
+[11/24 03:13:36     52s] There are 262 nets with weight being set
+[11/24 03:13:36     52s] There are 262 nets with bottomPreferredRoutingLayer being set
+[11/24 03:13:36     52s] There are 262 nets with avoidDetour being set
+[11/24 03:13:36     52s] Extracting standard cell pins and blockage ...... 
+[11/24 03:13:36     52s] Pin and blockage extraction finished
+[11/24 03:13:36     52s] % End Load floorplan data ... (date=11/24 03:13:36, total cpu=0:00:00.1, real=0:00:01.0, peak res=2617.2M, current mem=2617.2M)
+[11/24 03:13:36     52s] Reading congestion map file /home/ee671_22/Synthesis_Examples/ldpc_decoder/physical_design/out_pnr/05_final.enc.dat/ldpc_decoder.route.congmap.gz ...
+[11/24 03:13:36     52s] % Begin Load SymbolTable ... (date=11/24 03:13:36, mem=2617.7M)
+[11/24 03:13:36     52s] Suppress "**WARN ..." messages.
+[11/24 03:13:36     52s] Changing maximum routing layer from 10 to 7.
+[11/24 03:13:36     52s] routingBox: (0 0) (1539600 1532400)
+[11/24 03:13:36     52s] coreBox:    (30000 30000) (1509600 1502400)
+[11/24 03:13:36     52s] Un-suppress "**WARN ..." messages.
+[11/24 03:13:36     52s] % End Load SymbolTable ... (date=11/24 03:13:36, total cpu=0:00:00.1, real=0:00:00.0, peak res=2630.8M, current mem=2630.8M)
+[11/24 03:13:36     52s] Loading place ...
+[11/24 03:13:36     52s] % Begin Load placement data ... (date=11/24 03:13:36, mem=2630.8M)
+[11/24 03:13:36     52s] Reading placement file - /home/ee671_22/Synthesis_Examples/ldpc_decoder/physical_design/out_pnr/05_final.enc.dat/ldpc_decoder.place.gz.
+[11/24 03:13:36     52s] ** Reading stdCellPlacement_binary (Created by Innovus v23.17-s090_1 on Tue Nov 24 02:47:37 2026, version# 2) ...
+[11/24 03:13:36     53s] Read Views for adaptive view pruning ...
+[11/24 03:13:36     53s] Read 0 views from Binary DB for adaptive view pruning
+[11/24 03:13:36     53s] *** Completed restorePlace (cpu=0:00:00.1 real=0:00:00.0 mem=2725.3M) ***
+[11/24 03:13:36     53s] Total net length = 1.393e+06 (6.926e+05 7.004e+05) (ext = 7.175e+03)
+[11/24 03:13:36     53s] % End Load placement data ... (date=11/24 03:13:36, total cpu=0:00:00.2, real=0:00:00.0, peak res=2641.6M, current mem=2638.8M)
+[11/24 03:13:36     53s] Reading PG file /home/ee671_22/Synthesis_Examples/ldpc_decoder/physical_design/out_pnr/05_final.enc.dat/ldpc_decoder.pg.gz, version#2, (Created by Innovus v23.17-s090_1 on       Tue Nov 24 02:47:37 2026)
+[11/24 03:13:36     53s] *** Completed restorePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=2725.3M) ***
+[11/24 03:13:37     53s] % Begin Load routing data ... (date=11/24 03:13:36, mem=2641.6M)
+[11/24 03:13:37     53s] Reading routing file - /home/ee671_22/Synthesis_Examples/ldpc_decoder/physical_design/out_pnr/05_final.enc.dat/ldpc_decoder.route.gz.
+[11/24 03:13:37     53s] Reading Innovus routing data (Created by Innovus v23.17-s090_1 on Tue Nov 24 02:47:37 2026 Format: 23.1) ...
+[11/24 03:13:37     54s] *** Total 85189 nets are successfully restored.
+[11/24 03:13:37     54s] *** Completed restoreRoute (cpu=0:00:00.9 real=0:00:00.0 mem=2841.3M) ***
+[11/24 03:13:38     54s] % End Load routing data ... (date=11/24 03:13:37, total cpu=0:00:00.9, real=0:00:01.0, peak res=2759.5M, current mem=2759.5M)
+[11/24 03:13:38     54s] TAT_INFO: ::restoreCongMap REAL = 0 : CPU = 0 : MEM = 0.
+[11/24 03:13:38     54s] Reading property file /home/ee671_22/Synthesis_Examples/ldpc_decoder/physical_design/out_pnr/05_final.enc.dat/ldpc_decoder.prop
+[11/24 03:13:38     54s] *** Completed restoreProperty (cpu=0:00:00.1 real=0:00:00.0 mem=2847.3M) ***
+[11/24 03:13:38     54s] Reading dirtyarea snapshot file /home/ee671_22/Synthesis_Examples/ldpc_decoder/physical_design/out_pnr/05_final.enc.dat/ldpc_decoder.db.da.gz (Create by Innovus v23.17-s090_1 on Tue Nov 24 02:47:38 2026, version: 8).
+[11/24 03:13:39     54s] Set Default Input Pin Transition as 0.1 ps.
+[11/24 03:13:39     55s] eee: Design meta data file: /home/ee671_22/Synthesis_Examples/ldpc_decoder/physical_design/out_pnr/05_final.enc.dat/extraction/extractionMetaData.gz doesn't exist
+[11/24 03:13:39     55s] Extraction setup Started for TopCell ldpc_decoder 
+[11/24 03:13:39     55s] Initializing multi-corner RC extraction with 2 active RC Corners ...
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2773):	The via resistance between layers M0 and M1 could not be determined from the LEF technology file because the via resistance specification is missing. A default of 4 Ohms will be used as via resistance between these layers.
+[11/24 03:13:39     55s] Type 'man IMPEXT-2773' for more detail.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2776):	The via resistance between layers M1 and M2 is not defined in the capacitance table file. The via resistance of 1.5 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/24 03:13:39     55s] Type 'man IMPEXT-2776' for more detail.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2776):	The via resistance between layers M2 and M3 is not defined in the capacitance table file. The via resistance of 1.5 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/24 03:13:39     55s] Type 'man IMPEXT-2776' for more detail.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2776):	The via resistance between layers M3 and M4 is not defined in the capacitance table file. The via resistance of 1.5 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/24 03:13:39     55s] Type 'man IMPEXT-2776' for more detail.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2776):	The via resistance between layers M4 and M5 is not defined in the capacitance table file. The via resistance of 1.5 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/24 03:13:39     55s] Type 'man IMPEXT-2776' for more detail.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2776):	The via resistance between layers M5 and M6 is not defined in the capacitance table file. The via resistance of 1.5 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/24 03:13:39     55s] Type 'man IMPEXT-2776' for more detail.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2776):	The via resistance between layers M6 and M7 is not defined in the capacitance table file. The via resistance of 1.5 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/24 03:13:39     55s] Type 'man IMPEXT-2776' for more detail.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2776):	The via resistance between layers M7 and M8 is not defined in the capacitance table file. The via resistance of 0.22 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/24 03:13:39     55s] Type 'man IMPEXT-2776' for more detail.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2776):	The via resistance between layers M8 and M9 is not defined in the capacitance table file. The via resistance of 0.22 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/24 03:13:39     55s] Type 'man IMPEXT-2776' for more detail.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2776):	The via resistance between layers M9 and M10 is not defined in the capacitance table file. The via resistance of 0.041 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/24 03:13:39     55s] Type 'man IMPEXT-2776' for more detail.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M1 is not defined in the cap table. Therefore, the LEF value 0.16 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M2 is not defined in the cap table. Therefore, the LEF value 0.1399 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M3 is not defined in the cap table. Therefore, the LEF value 0.1399 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M4 is not defined in the cap table. Therefore, the LEF value 0.1399 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M5 is not defined in the cap table. Therefore, the LEF value 0.1399 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M6 is not defined in the cap table. Therefore, the LEF value 0.1399 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M7 is not defined in the cap table. Therefore, the LEF value 0.1399 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M8 is not defined in the cap table. Therefore, the LEF value 0.0218 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M9 is not defined in the cap table. Therefore, the LEF value 0.0218 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M10 is not defined in the cap table. Therefore, the LEF value 0.021 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2773):	The via resistance between layers M0 and M1 could not be determined from the LEF technology file because the via resistance specification is missing. A default of 4 Ohms will be used as via resistance between these layers.
+[11/24 03:13:39     55s] Type 'man IMPEXT-2773' for more detail.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2776):	The via resistance between layers M1 and M2 is not defined in the capacitance table file. The via resistance of 1.5 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/24 03:13:39     55s] Type 'man IMPEXT-2776' for more detail.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2776):	The via resistance between layers M2 and M3 is not defined in the capacitance table file. The via resistance of 1.5 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/24 03:13:39     55s] Type 'man IMPEXT-2776' for more detail.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2776):	The via resistance between layers M3 and M4 is not defined in the capacitance table file. The via resistance of 1.5 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/24 03:13:39     55s] Type 'man IMPEXT-2776' for more detail.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2776):	The via resistance between layers M4 and M5 is not defined in the capacitance table file. The via resistance of 1.5 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/24 03:13:39     55s] Type 'man IMPEXT-2776' for more detail.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2776):	The via resistance between layers M5 and M6 is not defined in the capacitance table file. The via resistance of 1.5 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/24 03:13:39     55s] Type 'man IMPEXT-2776' for more detail.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2776):	The via resistance between layers M6 and M7 is not defined in the capacitance table file. The via resistance of 1.5 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/24 03:13:39     55s] Type 'man IMPEXT-2776' for more detail.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2776):	The via resistance between layers M7 and M8 is not defined in the capacitance table file. The via resistance of 0.22 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/24 03:13:39     55s] Type 'man IMPEXT-2776' for more detail.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2776):	The via resistance between layers M8 and M9 is not defined in the capacitance table file. The via resistance of 0.22 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/24 03:13:39     55s] Type 'man IMPEXT-2776' for more detail.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2776):	The via resistance between layers M9 and M10 is not defined in the capacitance table file. The via resistance of 0.041 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/24 03:13:39     55s] Type 'man IMPEXT-2776' for more detail.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M1 is not defined in the cap table. Therefore, the LEF value 0.16 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M2 is not defined in the cap table. Therefore, the LEF value 0.1399 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M3 is not defined in the cap table. Therefore, the LEF value 0.1399 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M4 is not defined in the cap table. Therefore, the LEF value 0.1399 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M5 is not defined in the cap table. Therefore, the LEF value 0.1399 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M6 is not defined in the cap table. Therefore, the LEF value 0.1399 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M7 is not defined in the cap table. Therefore, the LEF value 0.1399 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M8 is not defined in the cap table. Therefore, the LEF value 0.0218 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M9 is not defined in the cap table. Therefore, the LEF value 0.0218 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/24 03:13:39     55s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M10 is not defined in the cap table. Therefore, the LEF value 0.021 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/24 03:13:39     55s] Summary of Active RC-Corners : 
+[11/24 03:13:39     55s]  
+[11/24 03:13:39     55s]  Analysis View: view_setup
+[11/24 03:13:39     55s]     RC-Corner Name        : rc_wc
+[11/24 03:13:39     55s]     RC-Corner Index       : 0
+[11/24 03:13:39     55s]     RC-Corner Temperature : 125 Celsius
+[11/24 03:13:39     55s]     RC-Corner Cap Table   : ''
+[11/24 03:13:39     55s]     RC-Corner PreRoute Res Factor         : 1
+[11/24 03:13:39     55s]     RC-Corner PreRoute Cap Factor         : 1
+[11/24 03:13:39     55s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[11/24 03:13:39     55s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[11/24 03:13:39     55s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[11/24 03:13:39     55s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from Cap Table]
+[11/24 03:13:39     55s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from Cap Table]
+[11/24 03:13:39     55s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[11/24 03:13:39     55s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[11/24 03:13:39     55s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[11/24 03:13:39     55s]  
+[11/24 03:13:39     55s]  Analysis View: view_hold
+[11/24 03:13:39     55s]     RC-Corner Name        : rc_bc
+[11/24 03:13:39     55s]     RC-Corner Index       : 1
+[11/24 03:13:39     55s]     RC-Corner Temperature : -40 Celsius
+[11/24 03:13:39     55s]     RC-Corner Cap Table   : ''
+[11/24 03:13:39     55s]     RC-Corner PreRoute Res Factor         : 1
+[11/24 03:13:39     55s]     RC-Corner PreRoute Cap Factor         : 1
+[11/24 03:13:39     55s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[11/24 03:13:39     55s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[11/24 03:13:39     55s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[11/24 03:13:39     55s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from Cap Table]
+[11/24 03:13:39     55s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from Cap Table]
+[11/24 03:13:39     55s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[11/24 03:13:39     55s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[11/24 03:13:39     55s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[11/24 03:13:39     55s] eee: RC Grid memory allocated = 232320 (44 X 44 X 10 X 12b)
+[11/24 03:13:39     55s] eee: pegSigSF=1.070000
+[11/24 03:13:39     55s] Initializing multi-corner resistance tables ...
+[11/24 03:13:39     55s] eee: Grid unit RC data computation started
+[11/24 03:13:39     55s] eee: Grid unit RC data computation completed
+[11/24 03:13:39     55s] eee: l=1 avDens=0.120095 usedTrk=19520.218476 availTrk=162540.000000 sigTrk=19520.218476
+[11/24 03:13:39     55s] eee: l=2 avDens=0.214088 usedTrk=30886.433610 availTrk=144270.000000 sigTrk=30886.433610
+[11/24 03:13:39     55s] eee: l=3 avDens=0.254441 usedTrk=36685.343096 availTrk=144180.000000 sigTrk=36685.343096
+[11/24 03:13:39     55s] eee: l=4 avDens=0.156406 usedTrk=22240.908189 availTrk=142200.000000 sigTrk=22240.908189
+[11/24 03:13:39     55s] eee: l=5 avDens=0.092954 usedTrk=10482.395195 availTrk=112770.000000 sigTrk=10482.395195
+[11/24 03:13:39     55s] eee: l=6 avDens=0.016776 usedTrk=366.900000 availTrk=21870.000000 sigTrk=366.900000
+[11/24 03:13:39     55s] eee: l=7 avDens=0.017514 usedTrk=253.774945 availTrk=14490.000000 sigTrk=253.774945
+[11/24 03:13:39     55s] eee: l=8 avDens=0.078435 usedTrk=1358.892727 availTrk=17325.000000 sigTrk=1358.892727
+[11/24 03:13:39     55s] eee: l=9 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[11/24 03:13:39     55s] eee: l=10 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[11/24 03:13:40     55s] eee: LAM-FP: thresh=1 ; dimX=3849.000000 ; dimY=3831.000000 ; multX=1.000000 ; multY=1.000000 ; minP=400 ; fpMult=1.000000 ;
+[11/24 03:13:40     55s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.277742 uaWl=1.000000 uaWlH=0.314800 aWlH=0.000000 lMod=0 pMax=0.840700 pMod=81 pModAss=50 wcR=0.666700 crit=0.000000 siPrev=0 newSi=0.001600 wHLS=1.666800 viaL=0.000000 shortMod=0.000000 fModUnas=0.000000 fModAs=0.000000 pDens=0.500000 
+[11/24 03:13:40     55s] eee: dbu = 2000, Design = [ll(0.000000, 0.000000) ur(769.800000, 766.200000)], Layers = [f(10) b(0)], Grid size = 18.000000 um, Grid Dim = (43 X 43)
+[11/24 03:13:40     55s] eee: Metal Layers Info:
+[11/24 03:13:40     55s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[11/24 03:13:40     55s] eee: |   Layer  |  Id |    W    |    S    |    P    |   uC   |   uR   | D | T | wS |
+[11/24 03:13:40     55s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[11/24 03:13:40     55s] eee: |       M1 |   1 |   0.090 |   0.090 |   0.200 |  0.000 |   1.78 | H | 0 |  1 |
+[11/24 03:13:40     55s] eee: |       M2 |   2 |   0.100 |   0.100 |   0.200 |  0.000 |   1.40 | V | 0 |  1 |
+[11/24 03:13:40     55s] eee: |       M3 |   3 |   0.100 |   0.100 |   0.200 |  0.000 |   1.40 | H | 0 |  1 |
+[11/24 03:13:40     55s] eee: |       M4 |   4 |   0.100 |   0.100 |   0.200 |  0.000 |   1.40 | V | 0 |  1 |
+[11/24 03:13:40     55s] eee: |       M5 |   5 |   0.100 |   0.100 |   0.200 |  0.000 |   1.40 | H | 0 |  1 |
+[11/24 03:13:40     55s] eee: |       M6 |   6 |   0.100 |   0.100 |   0.200 |  0.000 |   1.40 | V | 0 |  1 |
+[11/24 03:13:40     55s] eee: |       M7 |   7 |   0.100 |   0.100 |   0.200 |  0.000 |   1.40 | H | 0 |  1 |
+[11/24 03:13:40     55s] eee: |       M8 |   8 |   0.400 |   0.400 |   0.800 |  0.000 |   0.05 | V | 0 |  1 |
+[11/24 03:13:40     55s] eee: |       M9 |   9 |   0.400 |   0.400 |   0.800 |  0.000 |   0.05 | H | 0 |  1 |
+[11/24 03:13:40     55s] eee: |       AP |  10 |   3.000 |   2.000 |   6.500 |  0.000 |   0.01 | V | 0 |  1 |
+[11/24 03:13:40     55s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[11/24 03:13:40     55s] eee: uC/uR for corner rc_wc, min-width/min-spacing, 30 perc over/under densities.
+[11/24 03:13:40     55s] eee: +-----------------------NDR Info-----------------------+
+[11/24 03:13:40     55s] eee: NDR Count = 0, Fake NDR = 0
+[11/24 03:13:40     55s] Start generating vias ..
+[11/24 03:13:40     55s] ### import design signature (1): route=1 fixed_route=1 flt_obj=0 vio=1905142130 swire=1 shield_wire=1 net_attr=1 dirty_area=0 del_dirty_area=0 cell=0 placement=0 pin_access=1 inst_pattern=1 inst_orient=1 via=1358398383 routing_via=1 timing=1 sns=1 ppa_info=1
+[11/24 03:13:40     55s] #Skip building auto via since it is not turned on.
+[11/24 03:13:40     55s] Extracting standard cell pins and blockage ...... 
+[11/24 03:13:40     56s] Pin and blockage extraction finished
+[11/24 03:13:40     56s] Via generation completed.
+[11/24 03:13:40     56s] % Begin Load power constraints ... (date=11/24 03:13:40, mem=2800.7M)
+[11/24 03:13:40     56s] % End Load power constraints ... (date=11/24 03:13:40, total cpu=0:00:00.1, real=0:00:00.0, peak res=2823.9M, current mem=2823.9M)
+[11/24 03:13:40     56s] % Begin load AAE data ... (date=11/24 03:13:40, mem=2862.6M)
+[11/24 03:13:40     56s] **WARN: (IMPESI-3505):	setDelayCalMode -eng_enablePrePlacedFlow false (default=false) will be obsoleted along with its sgs2set equivalent.  This parameter will continue to be supported in the current release, but will be removed in the next major release of the software.
+[11/24 03:13:40     56s] AAE DB initialization (MEM=2889.929688 CPU=0:00:00.0 REAL=0:00:00.0) 
+[11/24 03:13:40     56s] % End load AAE data ... (date=11/24 03:13:40, total cpu=0:00:00.5, real=0:00:00.0, peak res=2890.3M, current mem=2890.3M)
+[11/24 03:13:40     56s] Restoring CCOpt config...
+[11/24 03:13:40     56s] 
+[11/24 03:13:40     56s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[11/24 03:13:40     56s] Summary for sequential cells identification: 
+[11/24 03:13:40     56s]   Identified SBFF number: 199
+[11/24 03:13:40     56s]   Identified MBFF number: 0
+[11/24 03:13:40     56s]   Identified SB Latch number: 84
+[11/24 03:13:40     56s]   Identified MB Latch number: 0
+[11/24 03:13:40     56s]   Not identified SBFF number: 0
+[11/24 03:13:40     56s]   Not identified MBFF number: 0
+[11/24 03:13:40     56s]   Not identified SB Latch number: 0
+[11/24 03:13:40     56s]   Not identified MB Latch number: 0
+[11/24 03:13:40     56s]   Number of sequential cells which are not FFs: 20
+[11/24 03:13:40     56s]  Visiting view : view_setup
+[11/24 03:13:40     56s]    : PowerDomain = none : Weighted F : unweighted  = 15.10 (1.000) with rcCorner = 0
+[11/24 03:13:40     56s]    : PowerDomain = none : Weighted F : unweighted  = 12.20 (1.000) with rcCorner = -1
+[11/24 03:13:40     56s]  Visiting view : view_hold
+[11/24 03:13:40     56s]    : PowerDomain = none : Weighted F : unweighted  = 7.40 (1.000) with rcCorner = 1
+[11/24 03:13:40     56s]    : PowerDomain = none : Weighted F : unweighted  = 6.40 (1.000) with rcCorner = -1
+[11/24 03:13:40     56s] 
+[11/24 03:13:40     56s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[11/24 03:13:40     56s]   Extracting original clock gating for clk...
+[11/24 03:13:41     57s]     clock_tree clk contains 24450 sinks and 0 clock gates.
+[11/24 03:13:41     57s]   Extracting original clock gating for clk done.
+[11/24 03:13:41     57s]   The skew group clk/func was created. It contains 24450 sinks and 1 sources.
+[11/24 03:13:41     57s]   The skew group clk/func was created. It contains 24450 sinks and 1 sources.
+[11/24 03:13:41     57s] Restoring CCOpt config done.
+[11/24 03:13:41     57s] 
+[11/24 03:13:41     57s] TimeStamp Deleting Cell Server Begin ...
+[11/24 03:13:41     57s] 
+[11/24 03:13:41     57s] TimeStamp Deleting Cell Server End ...
+[11/24 03:13:41     57s] 
+[11/24 03:13:41     57s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[11/24 03:13:41     57s] Summary for sequential cells identification: 
+[11/24 03:13:41     57s]   Identified SBFF number: 199
+[11/24 03:13:41     57s]   Identified MBFF number: 0
+[11/24 03:13:41     57s]   Identified SB Latch number: 84
+[11/24 03:13:41     57s]   Identified MB Latch number: 0
+[11/24 03:13:41     57s]   Not identified SBFF number: 0
+[11/24 03:13:41     57s]   Not identified MBFF number: 0
+[11/24 03:13:41     57s]   Not identified SB Latch number: 0
+[11/24 03:13:41     57s]   Not identified MB Latch number: 0
+[11/24 03:13:41     57s]   Number of sequential cells which are not FFs: 20
+[11/24 03:13:41     57s] Total number of combinational cells: 483
+[11/24 03:13:41     57s] Total number of sequential cells: 303
+[11/24 03:13:41     57s] Total number of tristate cells: 11
+[11/24 03:13:41     57s] Total number of level shifter cells: 0
+[11/24 03:13:41     57s] Total number of power gating cells: 0
+[11/24 03:13:41     57s] Total number of isolation cells: 0
+[11/24 03:13:41     57s] Total number of power switch cells: 0
+[11/24 03:13:41     57s] Total number of pulse generator cells: 0
+[11/24 03:13:41     57s] Total number of always on buffers: 0
+[11/24 03:13:41     57s] Total number of retention cells: 0
+[11/24 03:13:41     57s] Total number of physical cells: 19
+[11/24 03:13:41     57s] List of usable buffers: CKBD1 CKBD0 BUFFD1 BUFFD0 CKBD2 BUFFD2 CKBD3 BUFFD3 CKBD4 BUFFD4 CKBD6 BUFFD6 CKBD8 BUFFD8 CKBD12 BUFFD12 CKBD16 BUFFD16
+[11/24 03:13:41     57s] Total number of usable buffers: 18
+[11/24 03:13:41     57s] List of unusable buffers: GBUFFD1 GBUFFD3 GBUFFD2 GBUFFD4 GBUFFD8 CKBD20 BUFFD20 CKBD24 BUFFD24
+[11/24 03:13:41     57s] Total number of unusable buffers: 9
+[11/24 03:13:41     57s] List of usable inverters: INVD1 INVD0 CKND1 CKND0 INVD2 CKND2 INVD3 CKND3 INVD4 CKND4 INVD6 CKND6 INVD8 CKND8 INVD12 CKND12 INVD16 CKND16
+[11/24 03:13:41     57s] Total number of usable inverters: 18
+[11/24 03:13:41     57s] List of unusable inverters: GINVD2 GINVD1 GINVD4 GINVD3 GINVD8 INVD20 CKND20 INVD24 CKND24
+[11/24 03:13:41     57s] Total number of unusable inverters: 9
+[11/24 03:13:41     57s] List of identified usable delay cells: DEL005 DEL01 DEL015 DEL02 DEL0 DEL1 DEL2 DEL3 DEL4
+[11/24 03:13:41     57s] Total number of identified usable delay cells: 9
+[11/24 03:13:41     57s] List of identified unusable delay cells:
+[11/24 03:13:41     57s] Total number of identified unusable delay cells: 0
+[11/24 03:13:41     57s] 
+[11/24 03:13:41     57s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+[11/24 03:13:41     57s] 
+[11/24 03:13:41     57s] TimeStamp Deleting Cell Server Begin ...
+[11/24 03:13:41     57s] 
+[11/24 03:13:41     57s] TimeStamp Deleting Cell Server End ...
+[11/24 03:13:41     57s] #% End load design ... (date=11/24 03:13:41, total cpu=0:00:35.7, real=0:00:42.0, peak res=2940.9M, current mem=2932.9M)
+[11/24 03:13:41     57s] 
+[11/24 03:13:41     57s] *** Summary of all messages that are not suppressed in this session:
+[11/24 03:13:41     57s] Severity  ID               Count  Summary                                  
+[11/24 03:13:41     57s] WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[11/24 03:13:41     57s] WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+[11/24 03:13:41     57s] WARNING   IMPEXT-2766         20  The sheet resistance for layer %s is not...
+[11/24 03:13:41     57s] WARNING   IMPEXT-2773          2  The via resistance between layers %s and...
+[11/24 03:13:41     57s] WARNING   IMPEXT-2776         18  The via resistance between layers %s and...
+[11/24 03:13:41     57s] WARNING   IMPDC-1697           1  %s command need to be used after design ...
+[11/24 03:13:41     57s] WARNING   IMPESI-3505          1  setDelayCalMode -eng_%s (default=%s) wil...
+[11/24 03:13:41     57s] WARNING   IMPOPT-3602          1  The specified path group name %s is not ...
+[11/24 03:13:41     57s] WARNING   TECHLIB-302         20  No function defined for cell '%s'. The c...
+[11/24 03:13:41     57s] WARNING   TECHLIB-1435         3  The dc_current values are not monotonica...
+[11/24 03:13:41     57s] *** Message Summary: 71 warning(s), 0 error(s)
+[11/24 03:13:41     57s] 
+[11/24 03:14:46     59s] <CMD> zoomSelected -margin 50
+[11/24 03:15:35     60s] <CMD> zoomSelected -margin 50
+[11/24 03:15:47     60s] <CMD> zoomSelected -margin 50
+[11/24 03:17:49     62s] <CMD> zoomSelected -margin 50
+[11/24 03:17:50     62s] <CMD> zoomSelected -margin 50
+[11/24 03:18:47     63s] <CMD> zoomSelected -margin 50
+[11/24 03:18:55     63s] <CMD> zoomSelected -margin 50
+[11/24 03:18:55     63s] <CMD> zoomSelected -margin 50
+[11/24 03:18:59     64s] <CMD> fit
+[11/24 03:19:57     65s] 
+--------------------------------------------------------------------------------
+Exiting Innovus on Tue Nov 24 03:19:57 2026
+  Total CPU time:     0:01:06
+  Total real time:    0:08:03
+  Peak memory (main): 3544.19MB
+
+[11/24 03:19:57     65s] 
+[11/24 03:19:57     65s] *** Memory Usage v#1 (Current mem = 4062.680M, initial mem = 850.961M) ***
+[11/24 03:19:57     65s] 
+[11/24 03:19:57     65s] *** Summary of all messages that are not suppressed in this session:
+[11/24 03:19:57     65s] Severity  ID               Count  Summary                                  
+[11/24 03:19:57     65s] WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[11/24 03:19:57     65s] WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+[11/24 03:19:57     65s] WARNING   IMPEXT-2766         20  The sheet resistance for layer %s is not...
+[11/24 03:19:57     65s] WARNING   IMPEXT-2773          2  The via resistance between layers %s and...
+[11/24 03:19:57     65s] WARNING   IMPEXT-2776         18  The via resistance between layers %s and...
+[11/24 03:19:57     65s] WARNING   IMPDC-1697           1  %s command need to be used after design ...
+[11/24 03:19:57     65s] WARNING   IMPESI-3505          1  setDelayCalMode -eng_%s (default=%s) wil...
+[11/24 03:19:57     65s] WARNING   IMPOPT-3602          1  The specified path group name %s is not ...
+[11/24 03:19:57     65s] WARNING   TECHLIB-302         20  No function defined for cell '%s'. The c...
+[11/24 03:19:57     65s] WARNING   TECHLIB-1435         3  The dc_current values are not monotonica...
+[11/24 03:19:57     65s] *** Message Summary: 71 warning(s), 0 error(s)
+[11/24 03:19:57     65s] 
+[11/24 03:19:57     65s] --- Ending "Innovus" (totcpu=0:01:05, real=0:08:02, mem=4062.7M) ---

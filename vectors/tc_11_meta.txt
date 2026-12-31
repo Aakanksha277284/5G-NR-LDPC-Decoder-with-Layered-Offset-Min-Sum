@@ -1,0 +1,8 @@
+test case 11: max_iter_z32
+purpose: Iteration limit 1 and 5 on near-threshold frames
+seed 2026, llr_step 0.5
+frame  Z  nlayers  max_iter  rate   channel           n_llr  raw_hard_errors
+    0 32       12         1  0.500  AWGN +1.0 dB        640      97
+    1 32       12         5  0.500  AWGN +1.0 dB        640      96
+    2 32       12         1  0.500  AWGN +1.0 dB        640      69
+    3 32       12         5  0.500  AWGN +1.0 dB        640      77

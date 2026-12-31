@@ -1,0 +1,10 @@
+test case 14: z_switch
+purpose: Z changes from frame to frame
+seed 2026, llr_step 0.5
+frame  Z  nlayers  max_iter  rate   channel           n_llr  raw_hard_errors
+    0 16       12        16  0.500  AWGN +2.5 dB        320      24
+    1 32       12        16  0.500  AWGN +2.5 dB        640      58
+    2 16       12        16  0.500  AWGN +2.5 dB        320      32
+    3 32       12        16  0.500  AWGN +2.5 dB        640      82
+    4 16       12        16  0.500  AWGN +2.5 dB        320      30
+    5 32       12        16  0.500  AWGN +2.5 dB        640      70

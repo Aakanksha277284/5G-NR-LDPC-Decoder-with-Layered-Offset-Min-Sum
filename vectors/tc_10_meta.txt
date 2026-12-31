@@ -1,0 +1,7 @@
+test case 10: saturate_z32
+purpose: All LLRs at +/-31, 1% with the wrong sign
+seed 2026, llr_step 0.5
+frame  Z  nlayers  max_iter  rate   channel           n_llr  raw_hard_errors
+    0 32       12        16  0.500  sat, 1% flipped     640       6
+    1 32       12        16  0.500  sat, 1% flipped     640       6
+    2 32       12        16  0.500  sat, 1% flipped     640       6

@@ -1,0 +1,18 @@
+# seed 2026, llr_step 0.5
+# NN name frames total_llrs purpose
+00 zero_noiseless_z16 1 320 All-zero codeword, perfect channel
+01 zero_noiseless_z32 1 640 All-zero codeword, perfect channel
+02 rand_noiseless_z16 3 960 Random codewords, perfect channel
+03 rand_noiseless_z32 3 1920 Random codewords, perfect channel
+04 high_snr_z16 5 1600 Random codewords, Eb/N0 = 3 dB
+05 high_snr_z32 5 3200 Random codewords, Eb/N0 = 3 dB
+06 threshold_z16 10 3200 Near threshold, Eb/N0 = 1.0 dB: varied iteration counts
+07 threshold_z32 10 6400 Near threshold, Eb/N0 = 1.0 dB: varied iteration counts
+08 low_snr_z16 3 960 Very low SNR, Eb/N0 = -2 dB: expect no convergence
+09 low_snr_z32 3 1920 Very low SNR, Eb/N0 = -2 dB: expect no convergence
+10 saturate_z32 3 1920 All LLRs at +/-31, 1% with the wrong sign
+11 max_iter_z32 4 2560 Iteration limit 1 and 5 on near-threshold frames
+12 rates_z16 3 832 cfg_nlayers = 4, 12, 42 (rate 0.833, 0.5, 0.2)
+13 rates_z32 3 1664 cfg_nlayers = 4, 12, 42 (rate 0.833, 0.5, 0.2)
+14 z_switch 6 2880 Z changes from frame to frame
+15 back_to_back_z32 20 12800 20 frames back to back, mixed SNR (run with random stalls)
